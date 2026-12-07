@@ -1,0 +1,66 @@
+{
+  "CONFIG_ANDROID_PARANOID_NETWORK": {
+    "stock": "y",
+    "experimental": "n"
+  },
+  "CONFIG_DEVTMPFS": {
+    "stock": "n",
+    "experimental": "y"
+  },
+  "CONFIG_DEVTMPFS_MOUNT": {
+    "stock": "absent",
+    "experimental": "n"
+  },
+  "CONFIG_DRM_FBDEV_EMULATION": {
+    "stock": "n",
+    "experimental": "y"
+  },
+  "CONFIG_DRM_KMS_FB_HELPER": {
+    "stock": "absent",
+    "experimental": "y"
+  },
+  "CONFIG_FB_CFB_COPYAREA": {
+    "stock": "n",
+    "experimental": "y"
+  },
+  "CONFIG_FB_CFB_FILLRECT": {
+    "stock": "n",
+    "experimental": "y"
+  },
+  "CONFIG_FB_CFB_IMAGEBLIT": {
+    "stock": "n",
+    "experimental": "y"
+  },
+  "CONFIG_FB_DEFERRED_IO": {
+    "stock": "absent",
+    "experimental": "y"
+  },
+  "CONFIG_INPUT_EVDEV": {
+    "stock": "y",
+    "experimental": "m"
+  },
+  "CONFIG_IPC_NS": {
+    "stock": "absent",
+    "experimental": "y"
+  },
+  "CONFIG_NLS_ASCII": {
+    "stock": "n",
+    "experimental": "y"
+  },
+  "CONFIG_SYSVIPC": {
+    "stock": "n",
+    "experimental": "y"
+  },
+  "CONFIG_SYSVIPC_COMPAT": {
+    "stock": "absent",
+    "experimental": "y"
+  },
+  "CONFIG_SYSVIPC_SYSCTL": {
+    "stock": "absent",
+    "experimental": "y"
+  },
+  "CONFIG_USER_NS": {
+    "stock": "n",
+    "experimental": "y"
+  }
+}

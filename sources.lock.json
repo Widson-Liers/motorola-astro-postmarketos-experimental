@@ -9,5 +9,13 @@
   "target_kernel_release": "4.9.227-perf+",
   "build_host_observed": "Ubuntu 26.04.1 LTS WSL2; Python 3.14",
   "phone_status": "unresolved no-power/no-USB report after relock; paused",
-  "publication_date": "2026-12-07"
+  "publication_date": "2026-12-07",
+  "pmaports": {
+    "url": "https://gitlab.postmarketos.org/postmarketOS/pmaports.git",
+    "commit": "ad060d4854453c110a3e30c5add9904b932b834f"
+  },
+  "pmbootstrap": {
+    "url": "https://gitlab.postmarketos.org/postmarketOS/pmbootstrap.git",
+    "commit": "e0dfe2cda7f3a0b70cdcc96f3060100839322aa4"
+  }
 }
