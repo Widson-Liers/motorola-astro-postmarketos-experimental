@@ -1,0 +1,39 @@
+--- a/hw/xfree86/drivers/modesetting/drmmode_display.c
++++ b/hw/xfree86/drivers/modesetting/drmmode_display.c
+@@ -928,6 +928,36 @@
+     }
+ 
+     drmmode_ConvertToKMode(crtc->scrn, &kmode, &crtc->mode);
++    if (output_count == 1) {
++        drmModeConnectorPtr conn = drmModeGetConnector(drmmode->fd, output_ids[0]);
++        if (conn) {
++            const drmModeModeInfo *match = NULL;
++            for (int n = 0; n < conn->count_modes; n++) {
++                const drmModeModeInfo *m = &conn->modes[n];
++                if (m->clock != kmode.clock ||
++                    m->hdisplay != kmode.hdisplay || m->hsync_start != kmode.hsync_start ||
++                    m->hsync_end != kmode.hsync_end || m->htotal != kmode.htotal ||
++                    m->hskew != kmode.hskew || m->vdisplay != kmode.vdisplay ||
++                    m->vsync_start != kmode.vsync_start || m->vsync_end != kmode.vsync_end ||
++                    m->vtotal != kmode.vtotal || m->vscan != kmode.vscan ||
++                    m->flags != kmode.flags)
++                    continue;
++                if (match) {
++                    match = NULL;
++                    break;
++                }
++                match = m;
++            }
++            if (match) {
++                ErrorF("astro-drm connector mode=%s refresh=%u (requested %u) type=%x\n",
++                       match->name, match->vrefresh, kmode.vrefresh, match->type);
++                kmode = *match;
++            } else {
++                ErrorF("astro-drm no unique connector timing match (%d modes)\n", conn->count_modes);
++            }
++            drmModeFreeConnector(conn);
++        }
++    }
+     ret = drmModeSetCrtc(drmmode->fd, drmmode_crtc->mode_crtc->crtc_id,
+                          fb_id, x, y, output_ids, output_count, &kmode);
+     int saved = errno;

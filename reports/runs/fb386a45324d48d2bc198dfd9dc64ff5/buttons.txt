@@ -1,0 +1,16 @@
+2815.067 listening event1 gpio-keys
+2815.078 listening event0 qpnp_pon
+2815.088 ready; short Power toggles blanking; volume targets real default audio sink
+2835.050 event error: 'X11Window' object has no attribute 'get_title'
+2841.234 event error: 'X11Window' object has no attribute 'get_title'
+2847.466 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+2849.608 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+2850.953 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+2851.916 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+2852.190 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+2852.436 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+2854.513 event error: 'X11Window' object has no attribute 'get_title'
+2854.899 event error: 'X11Window' object has no attribute 'get_title'
+2855.801 event error: 'X11Window' object has no attribute 'get_title'
+2880.994 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+2883.357 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)

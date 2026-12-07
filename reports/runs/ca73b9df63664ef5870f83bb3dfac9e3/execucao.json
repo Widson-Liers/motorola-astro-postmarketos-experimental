@@ -1,0 +1,9 @@
+{
+  "hipotese": "Conectar NCM ao UDC sem escrita prematura de MAC que retornava ENODEV",
+  "mudanca": "MAC padrão do driver e conexão ao controlador antes de ler atributos de rede",
+  "esperado": "Adaptador NCM no Windows, DHCP e SSH; Xfce e toque preservados",
+  "image": "astro-build-3c9e875ec0a121a9ea889d8c3322bddb7d1eb23cff66f9013b9658f42a68cfcf.img",
+  "sha256": "3c9e875ec0a121a9ea889d8c3322bddb7d1eb23cff66f9013b9658f42a68cfcf",
+  "observacao_fisica": "Xfce e toque confirmados; Windows enumerou NCM, servidores iniciaram, mas kernel rejeitou pacotes com Wrong NDP SIGN; Android retornou e coleta concluída",
+  "proximo_passo": "Correção isolada do driver NCM preparada e validada na bancada; ainda exige compilação e validação no telefone"
+}

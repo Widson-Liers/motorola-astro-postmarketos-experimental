@@ -1,0 +1,10 @@
+{
+  "run_id": "3d05e93d61154f50820785d2bbc67ccf",
+  "physical_audio_confirmed": true,
+  "physical_volume_buttons_confirmed": true,
+  "physical_power_confirmed": true,
+  "confirmation": "tudo certo funcionou o volume e eu ouvi",
+  "applied_live": true,
+  "boot_image_audio_integrated": false,
+  "android_remains_default": true
+}

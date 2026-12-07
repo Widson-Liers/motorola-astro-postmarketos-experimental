@@ -1,0 +1,6 @@
+native init started
+postmarketOS root mounted
+DRM device ready
+switching to Linux root
+GDB starting
+GDB finished (0)

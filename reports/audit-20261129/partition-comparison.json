@@ -1,0 +1,283 @@
+{
+  "readonly_confirmed": true,
+  "no_storage_mounts_confirmed": true,
+  "partitions": {
+    "vbmeta_b": {
+      "present": true,
+      "bytes_compared": 4096,
+      "expected_sha256": "2901425dc474bb5c971b596901714a81c6992a65db628b891233ae6b8f311d0f",
+      "device_sha256": "2901425dc474bb5c971b596901714a81c6992a65db628b891233ae6b8f311d0f",
+      "matches_original_package": true,
+      "signature_valid": true,
+      "flags": 0,
+      "rollback_index": 18,
+      "descriptors": [
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbHashDescriptor",
+          "partition": "boot",
+          "image_size": 12034048
+        },
+        {
+          "type": "AvbHashDescriptor",
+          "partition": "dtbo",
+          "image_size": 340006
+        },
+        {
+          "type": "AvbHashDescriptor",
+          "partition": "recovery",
+          "image_size": 20652032
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "product",
+          "image_size": 2213851136
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "system",
+          "image_size": 1261166592
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "vendor",
+          "image_size": 522412032
+        }
+      ]
+    },
+    "vbmeta_a": {
+      "present": true,
+      "bytes_compared": 4096,
+      "expected_sha256": "2901425dc474bb5c971b596901714a81c6992a65db628b891233ae6b8f311d0f",
+      "device_sha256": "04616fa8f45d455d16609426641e9dc86387aec5e8e78330cccf02939545fefd",
+      "matches_original_package": false,
+      "signature_valid": true,
+      "flags": 0,
+      "rollback_index": 17,
+      "descriptors": [
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "image_size": null
+        },
+        {
+          "type": "AvbHashDescriptor",
+          "partition": "boot",
+          "image_size": 12029952
+        },
+        {
+          "type": "AvbHashDescriptor",
+          "partition": "dtbo",
+          "image_size": 340006
+        },
+        {
+          "type": "AvbHashDescriptor",
+          "partition": "recovery",
+          "image_size": 20647936
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "product",
+          "image_size": 2213851136
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "system",
+          "image_size": 1261117440
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "vendor",
+          "image_size": 522424320
+        }
+      ]
+    },
+    "boot_b": {
+      "present": true,
+      "bytes_compared": 67108864,
+      "expected_sha256": "02d4d7d3c0d811a894b5ce79ac9c76069b8c0e265f73287a4b5fa6bb3959276b",
+      "device_sha256": "02d4d7d3c0d811a894b5ce79ac9c76069b8c0e265f73287a4b5fa6bb3959276b",
+      "matches_original_package": true
+    },
+    "boot_a": {
+      "present": true,
+      "bytes_compared": 67108864,
+      "expected_sha256": "02d4d7d3c0d811a894b5ce79ac9c76069b8c0e265f73287a4b5fa6bb3959276b",
+      "device_sha256": "1c7dd6f6057e55c5669d99fb08f45b0a5c54ee76609c594f672caf592ce61754",
+      "matches_original_package": false
+    },
+    "dtbo_b": {
+      "present": true,
+      "bytes_compared": 8388608,
+      "expected_sha256": "e7425dd316a0ac569f9cacb0ab39fa42feda1ad13967e0ce2f941e6d30968d47",
+      "device_sha256": "e7425dd316a0ac569f9cacb0ab39fa42feda1ad13967e0ce2f941e6d30968d47",
+      "matches_original_package": true
+    },
+    "dtbo_a": {
+      "present": true,
+      "bytes_compared": 8388608,
+      "expected_sha256": "e7425dd316a0ac569f9cacb0ab39fa42feda1ad13967e0ce2f941e6d30968d47",
+      "device_sha256": "e536609293a0273831af85566f7acedc8e44eae6304e3d08677e51d8f7c0fc5b",
+      "matches_original_package": false
+    },
+    "recovery_b": {
+      "present": true,
+      "bytes_compared": 67108864,
+      "expected_sha256": "d59ba6df4f588c3ed5a00a3bde2b2271e159abea887c61f2d0b3a4c421ab3f45",
+      "device_sha256": "d59ba6df4f588c3ed5a00a3bde2b2271e159abea887c61f2d0b3a4c421ab3f45",
+      "matches_original_package": true
+    },
+    "recovery_a": {
+      "present": true,
+      "bytes_compared": 67108864,
+      "expected_sha256": "d59ba6df4f588c3ed5a00a3bde2b2271e159abea887c61f2d0b3a4c421ab3f45",
+      "device_sha256": "09f1dafbfb30a49bcf867f5326b78325ebcbca5143302c30be657f94cf50058c",
+      "matches_original_package": false
+    }
+  },
+  "scope": "critical boot partitions; logical system partitions pending"
+}

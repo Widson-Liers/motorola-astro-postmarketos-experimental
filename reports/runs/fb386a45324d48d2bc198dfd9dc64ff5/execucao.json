@@ -1,0 +1,11 @@
+{
+  "hipotese": "Corrigir rejeição Wrong NDP SIGN no kernel e permitir DHCP e SSH pelo USB NCM",
+  "mudanca": "Kernel recompilado com inicialização/sincronização de assinatura NDP e compatibilidade de metadados dos módulos conferida",
+  "esperado": "USB NCM reconhecido, DHCP e SSH autenticado; Xfce e toque mantidos; kernel sem Wrong NDP SIGN",
+  "image": "astro-kernel-ncm-ba4feecd244ce7c93a41dc3cf56bed7da0523425f501498819f4bf9b83a7d420.img",
+  "sha256": "ba4feecd244ce7c93a41dc3cf56bed7da0523425f501498819f4bf9b83a7d420",
+  "proximo_passo": "Correcoes no PC: Power sem chamada incompativel; monitor do hub renova ate 120 minutos respeitando teto do watchdog; captura final com motivo do retorno. Fontes verificadas, nenhuma nova imagem enviada ou gravada. Proximo teste precisa usar correcao e registrar Power/audio sem repetir validacoes resolvidas.",
+  "ssh_confirmado": true,
+  "observacao_fisica": "Xfce/toque/NCM/SSH e Jellyfin pelo hub confirmados. Sessao encerrada; Android conectado no slot B. Power falhou por get_title inexistente em X11Window; volume reconhecido, sem saida de audio. Hub sem falha demonstrada nos logs; monitor terminou 11h21, temporizador de retorno e principal hipotese.",
+  "jellyfin_reproducao_confirmada": true
+}

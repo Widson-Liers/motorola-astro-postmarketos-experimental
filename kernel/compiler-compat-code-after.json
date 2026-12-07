@@ -1,0 +1,10 @@
+{
+  "kernel/panic.o": {
+    ".text": "c7ffb3568c394081b7ea8b9dc8dd47f04adbe9ade63cc08d91b2d86dc0c79f28",
+    ".text.unlikely": "79a04084f01c0bf0125713ed7e4c1b7c2a1ae5476b89eb3c04620fe32b357560"
+  },
+  "kernel/printk/printk.o": {
+    ".text": "1dd52a6e26f37419dab88e4dd43b6e0f107cff80b3a29e3b6beebbbba11d6809",
+    ".text.unlikely": "182face05b15f69f5f51abb2b7d368b436318378072793aa4e6ab3bd5c61d3dc"
+  }
+}

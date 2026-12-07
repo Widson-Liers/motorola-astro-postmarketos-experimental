@@ -1,0 +1,13 @@
+{
+  "kernel": {
+    "url": "https://github.com/MotorolaMobilityLLC/kernel-msm.git",
+    "commit": "5f40e7777c3bd6a0106bd8b67f91b27d0c3f18e5",
+    "patch": "kernel/complete-source.patch",
+    "patch_sha256": "3acaa4708bdfa30007f106ba2578b67147daa88f546affa078e8446e6eb95035"
+  },
+  "compiler_observed": "aarch64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "target_kernel_release": "4.9.227-perf+",
+  "build_host_observed": "Ubuntu 26.04.1 LTS WSL2; Python 3.14",
+  "phone_status": "unresolved no-power/no-USB report after relock; paused",
+  "publication_date": "2026-12-07"
+}

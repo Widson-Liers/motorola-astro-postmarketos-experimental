@@ -1,0 +1,9 @@
+{
+  "hipotese": "Confirmar acesso SSH após corrigir dependências perdidas na troca de raiz",
+  "mudanca": "Copiar arquivos de manutenção e capturador para a raiz Linux antes de switch_root",
+  "esperado": "maintenance.txt presente, USB RNDIS enumerado e SSH autenticado",
+  "image": "astro-build-89cf4df0da3adbdce01f159d4a29bc905421a7bcf69ce048635b62cc711ed603.img",
+  "sha256": "89cf4df0da3adbdce01f159d4a29bc905421a7bcf69ce048635b62cc711ed603",
+  "observacao_fisica": "Xfce visível; toque sem resposta; Android retornou e registros foram recolhidos",
+  "proximo_passo": "Validar fallback de função RNDIS Qualcomm; investigar carregamento Himax antes de ajustar XTest"
+}

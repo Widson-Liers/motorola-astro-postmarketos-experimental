@@ -1,0 +1,12 @@
+{
+  "hipotese": "CPIO com pais antes dos arquivos permite iniciar USB da auditoria",
+  "mudanca": "Somente ordem CPIO e validacao round-trip; mesmo kernel e bloqueio readonly",
+  "esperado": "SSH autenticado e MMC readonly antes de comparar Android",
+  "image": "audit-readonly-681ae7397f7918b452bb7b248e671d26c89f94e0641d58410f9795534679a48a.img",
+  "sha256": "681ae7397f7918b452bb7b248e671d26c89f94e0641d58410f9795534679a48a",
+  "autorizacao": "Usuario confirmou segundo reinicio temporario de auditoria; sem lock/flash/erase",
+  "resultado": "Auditoria concluida: seis particoes Android em cada slot validadas pelas assinaturas Motorola. Slot B original atual; slot A original anterior. Firmware OEM ativo compativel com pacote; arquivos BT/DSP identicos. Android voltou no B, bootloader unlocked. Nenhum lock/flash/erase.",
+  "report": "outputs/firmware-android-original-astro/auditoria-20261129/conclusao.json",
+  "observacao_fisica": "Auditoria original concluida. Apos backup e autorizacao explicita, proprietario confirmou relock. Motorola respondeu Bootloader is now locked; securestate flashing_locked, slot B successful e bootable. Reinicio para Android aceito; tela inicial ainda aguardando confirmacao fisica.",
+  "proximo_passo": "Android com bootloader TRAVADO. Confirmar tela de configuracao e encerrar. Nao iniciar Linux/TWRP nem desbloquear automaticamente; projeto PC preservado."
+}

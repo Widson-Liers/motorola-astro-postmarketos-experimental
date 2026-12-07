@@ -1,0 +1,9 @@
+{
+  "hipotese": "Localizar a parada anterior aos registros da tentativa eca2695a",
+  "mudanca": "Coleta antecipada e registro de falhas antes da montagem do Linux",
+  "esperado": "Pasta do ID com status e kernel-early ou confirmação da falha anterior ao cartão",
+  "image": "astro-build-a9d4a48ce1dad5460e55762567e8841f224b32c8efcc14256589a336fc56014a.img",
+  "sha256": "a9d4a48ce1dad5460e55762567e8841f224b32c8efcc14256589a336fc56014a",
+  "observacao_fisica": "Tela preta/logotipo/bateria; Android reconectado e cartão sem pasta da execução",
+  "proximo_passo": "Validar imagem separada de manutenção USB antes de retomar correções do toque"
+}

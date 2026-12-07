@@ -1,0 +1,9 @@
+{
+  "hipotese": "Ativar rede USB com funções Qualcomm sem perder o toque corrigido",
+  "mudanca": "Script usb-reparar com seleção Qualcomm, interface IPA, DHCP e SSH; kernel e firmware preservados",
+  "esperado": "Xfce e toque mantidos; rede USB e SSH confirmados, ou erro detalhado em usb-reparo.txt",
+  "image": "astro-build-a7b31334c4e5981ba3052558cf8c00183c3c6d6a86c3c4fda3527a07b6cdfa34.img",
+  "sha256": "a7b31334c4e5981ba3052558cf8c00183c3c6d6a86c3c4fda3527a07b6cdfa34",
+  "observacao_fisica": "Android retornou; logs completos confirmam Xfce, clique e 4341 eventos. USB GSI falhou com IPA não pronto e timeout -110",
+  "proximo_passo": "Validar correção NCM compilada no kernel real; imagem b8c81 preserva toque e vídeo"
+}

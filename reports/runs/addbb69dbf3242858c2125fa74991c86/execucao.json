@@ -1,0 +1,9 @@
+{
+  "hipotese": "Entregar firmware HLT pelo fallback sysfs para eliminar -11 e produzir eventos reais de toque",
+  "mudanca": "Carregador userspace limitado ao firmware HLT conferido, copiado para a raiz Linux; USB da base controle preservado",
+  "esperado": "firmware.txt registra entrega, kernel não repete falha -11 e toque confirma clique GTK; última tentativa independente",
+  "image": "astro-build-5f461090967a163fd4c53610fbaf70d463033161cff70f79b20c03fc6faf7ba6.img",
+  "sha256": "5f461090967a163fd4c53610fbaf70d463033161cff70f79b20c03fc6faf7ba6",
+  "observacao_fisica": "Xfce e toque confirmados; firmware entregue, 1344 eventos e clique GTK registrados; Android retornou e coleta concluída",
+  "proximo_passo": "Script USB separado preparado em derivação da imagem funcional; validar conexão sem alterar firmware ou vídeo"
+}

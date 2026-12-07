@@ -1,0 +1,68 @@
+--- a/hw/xfree86/drivers/modesetting/drmmode_display.c
++++ b/hw/xfree86/drivers/modesetting/drmmode_display.c
+@@ -880,8 +880,16 @@
+         if (test_only)
+             flags |= DRM_MODE_ATOMIC_TEST_ONLY;
+ 
+-        if (ret == 0)
++        if (ret == 0) {
+             ret = drmModeAtomicCommit(ms->fd, req, flags, NULL);
++            int saved = errno;
++            ErrorF("astro-drm AtomicCommit crtc=%u fb=%u flags=%x rc=%d errno=%d\n",
++                   drmmode_crtc->mode_crtc->crtc_id, fb_id, flags, ret, ret ? saved : 0);
++            errno = saved;
++        } else {
++            ErrorF("astro-drm AtomicProperties crtc=%u fb=%u rc=%d\n",
++                   drmmode_crtc->mode_crtc->crtc_id, fb_id, ret);
++        }
+ 
+         if (ret == 0 && !test_only) {
+             for (i = 0; i < xf86_config->num_output; i++) {
+@@ -922,10 +930,15 @@
+     drmmode_ConvertToKMode(crtc->scrn, &kmode, &crtc->mode);
+     ret = drmModeSetCrtc(drmmode->fd, drmmode_crtc->mode_crtc->crtc_id,
+                          fb_id, x, y, output_ids, output_count, &kmode);
++    int saved = errno;
++    ErrorF("astro-drm SetCrtc crtc=%u fb=%u connectors=%d first=%u xy=%d,%d mode=%s clock=%u flags=%x rc=%d errno=%d\n",
++           drmmode_crtc->mode_crtc->crtc_id, fb_id, output_count, output_count ? output_ids[0] : 0,
++           x, y, kmode.name, kmode.clock, kmode.flags, ret, ret ? saved : 0);
+ 
+     drmmode_set_ctm(crtc, ctm);
+ 
+     free(output_ids);
++    if (ret) errno = saved;
+     return ret;
+ }
+ 
+@@ -1061,17 +1074,29 @@
+                 modifiers[i] = gbm_bo_get_modifier(bo->gbm);
+             }
+ 
+-            return drmModeAddFB2WithModifiers(drmmode->fd, bo->width, bo->height,
++            int rc = drmModeAddFB2WithModifiers(drmmode->fd, bo->width, bo->height,
+                                               format, handles, strides,
+                                               offsets, modifiers, fb_id,
+                                               DRM_MODE_FB_MODIFIERS);
++            int saved = errno;
++            ErrorF("astro-drm AddFB2WithModifiers fourcc=%08x pitch=%u fb=%u rc=%d errno=%d\n",
++                   format, strides[0], rc ? 0 : *fb_id, rc, rc ? saved : 0);
++            errno = saved;
++            return rc;
+         }
+     }
+ #endif
+-    return drmModeAddFB(drmmode->fd, bo->width, bo->height,
++    int rc = drmModeAddFB(drmmode->fd, bo->width, bo->height,
+                         drmmode->scrn->depth, drmmode->kbpp,
+                         drmmode_bo_get_pitch(bo),
+                         drmmode_bo_get_handle(bo), fb_id);
++    int saved = errno;
++    ErrorF("astro-drm AddFB %ux%u depth=%d bpp=%d format=%s pitch=%u fb=%u rc=%d errno=%d\n",
++           bo->width, bo->height, drmmode->scrn->depth, drmmode->kbpp,
++           drmmode->scrn->depth == 24 && drmmode->kbpp == 32 ? "XR24(legacy)" : "legacy",
++           drmmode_bo_get_pitch(bo), rc ? 0 : *fb_id, rc, rc ? saved : 0);
++    errno = saved;
++    return rc;
+ }
+ 
+ static Bool

@@ -1,0 +1,185 @@
+{
+  "scope": "OEM bootloader/radio/BT/DSP/logo payload bytes; excludes per-device provisioning and calibration",
+  "partitions": {
+    "cmnlib_b": {
+      "bytes_compared": 519296,
+      "matches_original": true,
+      "expected_sha256": "9e7c9cf2ca9cea8263a1394d4cf51d5e1458ca95ff74bf678d1696ef9c89d788",
+      "device_sha256": "9e7c9cf2ca9cea8263a1394d4cf51d5e1458ca95ff74bf678d1696ef9c89d788"
+    },
+    "cmnlib_a": {
+      "bytes_compared": 519296,
+      "matches_original": false,
+      "expected_sha256": "9e7c9cf2ca9cea8263a1394d4cf51d5e1458ca95ff74bf678d1696ef9c89d788",
+      "device_sha256": "c5b035af6643dbd243b98d14ef18ba78384cefb1255c65f33f60e042e24f3d6d"
+    },
+    "cmnlib64_b": {
+      "bytes_compared": 519296,
+      "matches_original": true,
+      "expected_sha256": "413f320cd1b090e52c1671c1c4f570b9977b22c69e6d503ad6532fb1da0621a4",
+      "device_sha256": "413f320cd1b090e52c1671c1c4f570b9977b22c69e6d503ad6532fb1da0621a4"
+    },
+    "cmnlib64_a": {
+      "bytes_compared": 519296,
+      "matches_original": false,
+      "expected_sha256": "413f320cd1b090e52c1671c1c4f570b9977b22c69e6d503ad6532fb1da0621a4",
+      "device_sha256": "33d3f7b7ad7ec6056019c2da242bb6f1989e5145cf4626d86d44edd97e508434"
+    },
+    "keymaster_b": {
+      "bytes_compared": 519296,
+      "matches_original": true,
+      "expected_sha256": "a5c6c647cd0bd7e45d38575f6826836cf845eaeac657b53ab54630e4ab189ed7",
+      "device_sha256": "a5c6c647cd0bd7e45d38575f6826836cf845eaeac657b53ab54630e4ab189ed7"
+    },
+    "keymaster_a": {
+      "bytes_compared": 519296,
+      "matches_original": false,
+      "expected_sha256": "a5c6c647cd0bd7e45d38575f6826836cf845eaeac657b53ab54630e4ab189ed7",
+      "device_sha256": "da80d778d7700c0e05048ab485cfb04d18b6b2386d36f212b14098e4eda765a6"
+    },
+    "hyp_b": {
+      "bytes_compared": 519296,
+      "matches_original": true,
+      "expected_sha256": "8f2278bfdeba09f5177fc43cac626a19ead8e95e5051a1e3ad514e97824adafc",
+      "device_sha256": "8f2278bfdeba09f5177fc43cac626a19ead8e95e5051a1e3ad514e97824adafc"
+    },
+    "hyp_a": {
+      "bytes_compared": 519296,
+      "matches_original": false,
+      "expected_sha256": "8f2278bfdeba09f5177fc43cac626a19ead8e95e5051a1e3ad514e97824adafc",
+      "device_sha256": "406d5d79e0b524ffe2c430034e03555a85a6867708e6abe4c88b94129f86b21f"
+    },
+    "tz_b": {
+      "bytes_compared": 4189312,
+      "matches_original": true,
+      "expected_sha256": "91e3581bf1e1cd7a4a0029fecabf5e4b836e55f19ef79203beeeaff264bcedde",
+      "device_sha256": "91e3581bf1e1cd7a4a0029fecabf5e4b836e55f19ef79203beeeaff264bcedde"
+    },
+    "tz_a": {
+      "bytes_compared": 4189312,
+      "matches_original": false,
+      "expected_sha256": "91e3581bf1e1cd7a4a0029fecabf5e4b836e55f19ef79203beeeaff264bcedde",
+      "device_sha256": "9ab1241557d109183cf7237ce9ce950224015e126173a13fe67ffa7f3c4d17bc"
+    },
+    "devcfg_b": {
+      "bytes_compared": 126080,
+      "matches_original": true,
+      "expected_sha256": "a31c582576e1054446da2d14ccbc1bb6dd0e56bc3b4175bbcf558777794f86cf",
+      "device_sha256": "a31c582576e1054446da2d14ccbc1bb6dd0e56bc3b4175bbcf558777794f86cf"
+    },
+    "devcfg_a": {
+      "bytes_compared": 126080,
+      "matches_original": false,
+      "expected_sha256": "a31c582576e1054446da2d14ccbc1bb6dd0e56bc3b4175bbcf558777794f86cf",
+      "device_sha256": "867ddff446b4b7d14678db8aee707c16f38ca52549e138e90784d2e4cd855142"
+    },
+    "aop_b": {
+      "bytes_compared": 519296,
+      "matches_original": true,
+      "expected_sha256": "b6ae3bd6039f1b326b3841f81a173f29679f01e73868165fb7c4eccab3d36277",
+      "device_sha256": "b6ae3bd6039f1b326b3841f81a173f29679f01e73868165fb7c4eccab3d36277"
+    },
+    "aop_a": {
+      "bytes_compared": 519296,
+      "matches_original": false,
+      "expected_sha256": "b6ae3bd6039f1b326b3841f81a173f29679f01e73868165fb7c4eccab3d36277",
+      "device_sha256": "6069ef13097d39a517fbc50eba1da5e9c6dc04c86cafbb8f3d08bedd61a1e8ed"
+    },
+    "abl_b": {
+      "bytes_compared": 339968,
+      "matches_original": true,
+      "expected_sha256": "ed9575bddb6d7bd8971a3c4ce5ae9070fcddbd89d7aea923e6508eda1830ccda",
+      "device_sha256": "ed9575bddb6d7bd8971a3c4ce5ae9070fcddbd89d7aea923e6508eda1830ccda"
+    },
+    "abl_a": {
+      "bytes_compared": 339968,
+      "matches_original": false,
+      "expected_sha256": "ed9575bddb6d7bd8971a3c4ce5ae9070fcddbd89d7aea923e6508eda1830ccda",
+      "device_sha256": "53e1ec52abd75f88e110ffcc3ce657aad431538fa7688e7a88e65fc607309203"
+    },
+    "qupfw_b": {
+      "bytes_compared": 76928,
+      "matches_original": true,
+      "expected_sha256": "74aa636a9cc98d3d120f274511fa00a2a4321c98314cce54db32cbafd84ffd9d",
+      "device_sha256": "74aa636a9cc98d3d120f274511fa00a2a4321c98314cce54db32cbafd84ffd9d"
+    },
+    "qupfw_a": {
+      "bytes_compared": 76928,
+      "matches_original": false,
+      "expected_sha256": "74aa636a9cc98d3d120f274511fa00a2a4321c98314cce54db32cbafd84ffd9d",
+      "device_sha256": "7a274f7072b82821214cbfbc630e1546f24d2659dfbd15090712a6b5536f231b"
+    },
+    "xbl_config_b": {
+      "bytes_compared": 126080,
+      "matches_original": true,
+      "expected_sha256": "7cdac225a5edc6e70a268fd9ba8e83beaf8d78b4ab1a1589623ec37c7b548270",
+      "device_sha256": "7cdac225a5edc6e70a268fd9ba8e83beaf8d78b4ab1a1589623ec37c7b548270"
+    },
+    "xbl_config_a": {
+      "bytes_compared": 126080,
+      "matches_original": false,
+      "expected_sha256": "7cdac225a5edc6e70a268fd9ba8e83beaf8d78b4ab1a1589623ec37c7b548270",
+      "device_sha256": "072ec8b34d14bf6a3666a706ffa4e293589e00cb719c75b755ca3da15aa845e3"
+    },
+    "xbl_b": {
+      "bytes_compared": 4058240,
+      "matches_original": true,
+      "expected_sha256": "704339f66a7bb6dcb8b2cf1e2b901194193600f81717b79aafe10c065b4bce44",
+      "device_sha256": "704339f66a7bb6dcb8b2cf1e2b901194193600f81717b79aafe10c065b4bce44"
+    },
+    "xbl_a": {
+      "bytes_compared": 4058240,
+      "matches_original": false,
+      "expected_sha256": "704339f66a7bb6dcb8b2cf1e2b901194193600f81717b79aafe10c065b4bce44",
+      "device_sha256": "bce4343af4fd580fcbebe447158c427d903653d9b0aad7249935bad9f87ea2f7"
+    },
+    "modem_b": {
+      "bytes_compared": 188743680,
+      "matches_original": true,
+      "expected_sha256": "e94fdf010ba02c2c53d1991f396529d8188040fddb34e57e58fb27b4972fc72c",
+      "device_sha256": "e94fdf010ba02c2c53d1991f396529d8188040fddb34e57e58fb27b4972fc72c"
+    },
+    "modem_a": {
+      "bytes_compared": 188743680,
+      "matches_original": false,
+      "expected_sha256": "e94fdf010ba02c2c53d1991f396529d8188040fddb34e57e58fb27b4972fc72c",
+      "device_sha256": "ca44666df879910d275adb0720fff18458e774d02db0cd263f219c2e08a01fa8"
+    },
+    "bluetooth_b": {
+      "bytes_compared": 4718592,
+      "matches_original": false,
+      "expected_sha256": "1e6e055322e2e83b67e970a85208677b6f0ed729924e23f104b303ae68aa2d1d",
+      "device_sha256": "885778427e43133d6a318c56aa898bbc817e670cf4cffca21789bb84cae4d293"
+    },
+    "bluetooth_a": {
+      "bytes_compared": 4718592,
+      "matches_original": false,
+      "expected_sha256": "1e6e055322e2e83b67e970a85208677b6f0ed729924e23f104b303ae68aa2d1d",
+      "device_sha256": "2a2da4951b07c918c4b69e9456bfa593339d1eb1861b2136d3b7f29920b68200"
+    },
+    "dsp_b": {
+      "bytes_compared": 33554432,
+      "matches_original": false,
+      "expected_sha256": "05ff99d325de5d6d8a4ead8702005a79464ccda4aa179bba9017462df97ce3a9",
+      "device_sha256": "7aeb1c1a01110f4a774fc46b529a76e9371996517d876c00fd415ff42b454a58"
+    },
+    "dsp_a": {
+      "bytes_compared": 33554432,
+      "matches_original": true,
+      "expected_sha256": "05ff99d325de5d6d8a4ead8702005a79464ccda4aa179bba9017462df97ce3a9",
+      "device_sha256": "05ff99d325de5d6d8a4ead8702005a79464ccda4aa179bba9017462df97ce3a9"
+    },
+    "logo_b": {
+      "bytes_compared": 2531328,
+      "matches_original": true,
+      "expected_sha256": "412141bfafcb4a8afc59eaedc8b2e60e2a50d2733532e8bb3b8e005e06c9649e",
+      "device_sha256": "412141bfafcb4a8afc59eaedc8b2e60e2a50d2733532e8bb3b8e005e06c9649e"
+    },
+    "logo_a": {
+      "bytes_compared": 2531328,
+      "matches_original": false,
+      "expected_sha256": "412141bfafcb4a8afc59eaedc8b2e60e2a50d2733532e8bb3b8e005e06c9649e",
+      "device_sha256": "639b2c3d87f321310cc5535182973e16dec142e8598ae3deddc8c6fa1f1745d6"
+    }
+  }
+}

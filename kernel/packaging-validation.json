@@ -1,0 +1,15 @@
+{
+  "boot_id_gzip_cpio": "passed",
+  "dtb_dtbo_second_stage": "unchanged",
+  "non_module_ramdisk_files": "unchanged",
+  "module_elf_sections": "unchanged",
+  "module_signatures_verified": [
+    "vendor/lib/modules/1.1/himax_v2_mmi.ko",
+    "vendor/lib/modules/1.1/himax_v2_mmi_hx83102d.ko",
+    "vendor/lib/modules/1.1/nova_0flash_mmi.ko"
+  ],
+  "signer_certificate_embedded": true,
+  "phone_boot_tested": false,
+  "sha256": "ba4feecd244ce7c93a41dc3cf56bed7da0523425f501498819f4bf9b83a7d420",
+  "bytes": 47779840
+}

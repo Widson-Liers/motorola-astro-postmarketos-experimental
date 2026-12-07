@@ -1,0 +1,8 @@
+securestate: flashing_locked
+Finished. Total time: 0.000s
+current-slot: b
+Finished. Total time: 0.000s
+slot-successful:b: yes
+Finished. Total time: 0.000s
+slot-unbootable:b: no
+Finished. Total time: 0.000s

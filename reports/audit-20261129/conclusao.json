@@ -1,0 +1,49 @@
+{
+  "audit_run": "59f851ec362641d6bc3ff4dc596932ba",
+  "storage_readonly_confirmed": true,
+  "no_storage_mounts_confirmed": true,
+  "android_slots": {
+    "b": {
+      "signature_trusted": true,
+      "all_six_partitions_verified": true,
+      "fingerprint": "motorola/astro_retail/astro:11/RPLS31.Q2-63-10-2-9/c6698:user/release-keys",
+      "patch": "2022-06-01",
+      "rollback_index": 18
+    },
+    "a": {
+      "signature_trusted": true,
+      "all_six_partitions_verified": true,
+      "fingerprint": "motorola/astro_retail/astro:11/RPLS31.Q2-63-10-2-8/f8c57:user/release-keys",
+      "patch": "2022-04-01",
+      "rollback_index": 17
+    }
+  },
+  "firmware_slot_b": {
+    "cmnlib_b": "original payload bytes match",
+    "cmnlib64_b": "original payload bytes match",
+    "keymaster_b": "original payload bytes match",
+    "hyp_b": "original payload bytes match",
+    "tz_b": "original payload bytes match",
+    "devcfg_b": "original payload bytes match",
+    "aop_b": "original payload bytes match",
+    "abl_b": "original payload bytes match",
+    "qupfw_b": "original payload bytes match",
+    "xbl_config_b": "original payload bytes match",
+    "xbl_b": "original payload bytes match",
+    "modem_b": "original payload bytes match",
+    "bluetooth_b": "all firmware files match; raw filesystem metadata differs",
+    "dsp_b": "all firmware files match; raw filesystem metadata differs",
+    "logo_b": "original payload bytes match"
+  },
+  "lock_performed": false,
+  "flash_performed": false,
+  "erase_performed": false,
+  "return_to_android": "confirmed by ADB: boot completed, original fingerprint, slot B, bootloader still unlocked",
+  "scope_limitations": [
+    "Does not certify OEM permission to relock or application integrity verdicts",
+    "Does not compare per-device calibration/provisioning or userdata",
+    "Older slot A bootloader payloads differ from newer package; not certified against an older OEM package",
+    "AVB FEC repair redundancy not independently verified; data and hash trees verified"
+  ],
+  "conclusion": "Current slot B Android verified original; slot A Android is an older valid OEM-signed version. No Linux/custom boot found in verified Android boot partitions."
+}

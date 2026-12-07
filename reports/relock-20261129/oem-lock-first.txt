@@ -1,0 +1,4 @@
+(bootloader) Bootloader is now locked
+
+OKAY [ 22.074s]
+Finished. Total time: 22.075s

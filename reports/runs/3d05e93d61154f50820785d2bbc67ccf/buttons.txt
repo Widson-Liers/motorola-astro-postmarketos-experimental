@@ -1,0 +1,164 @@
+8.928 listening event1 gpio-keys
+8.939 listening event0 qpnp_pon
+8.943 ready; short Power toggles blanking; volume targets real default audio sink
+76.813 key code=116 value=1
+77.007 key code=116 value=0
+77.026 power screen_blanked=True; password_lock=False
+78.382 key code=116 value=1
+78.586 key code=116 value=0
+78.597 power screen_blanked=False; password_lock=False
+84.264 key code=115 value=1
+86.282 event error: Command '['wpctl', 'set-volume', '-l', '1.0', '@DEFAULT_AUDIO_SINK@', '5%+']' timed out after 2 seconds
+86.299 key code=115 value=0
+86.310 key code=115 value=1
+88.324 event error: Command '['wpctl', 'set-volume', '-l', '1.0', '@DEFAULT_AUDIO_SINK@', '5%+']' timed out after 2 seconds
+88.332 key code=115 value=1
+90.346 event error: Command '['wpctl', 'set-volume', '-l', '1.0', '@DEFAULT_AUDIO_SINK@', '5%+']' timed out after 2 seconds
+90.908 key code=114 value=1
+92.925 event error: Command '['wpctl', 'set-volume', '-l', '1.0', '@DEFAULT_AUDIO_SINK@', '5%-']' timed out after 2 seconds
+92.933 key code=114 value=0
+92.943 key code=114 value=1
+94.955 event error: Command '['wpctl', 'set-volume', '-l', '1.0', '@DEFAULT_AUDIO_SINK@', '5%-']' timed out after 2 seconds
+94.965 key code=115 value=1
+96.975 event error: Command '['wpctl', 'set-volume', '-l', '1.0', '@DEFAULT_AUDIO_SINK@', '5%+']' timed out after 2 seconds
+96.984 key code=114 value=0
+96.988 key code=114 value=1
+98.998 event error: Command '['wpctl', 'set-volume', '-l', '1.0', '@DEFAULT_AUDIO_SINK@', '5%-']' timed out after 2 seconds
+99.008 key code=115 value=0
+99.013 key code=115 value=1
+101.022 event error: Command '['wpctl', 'set-volume', '-l', '1.0', '@DEFAULT_AUDIO_SINK@', '5%+']' timed out after 2 seconds
+184.860 key code=115 value=1
+184.931 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+184.987 key code=115 value=0
+185.210 key code=115 value=1
+185.242 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+185.347 key code=115 value=0
+185.514 key code=115 value=1
+185.549 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+185.654 key code=115 value=0
+185.807 key code=115 value=1
+185.839 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+185.970 key code=115 value=0
+186.134 key code=115 value=1
+186.167 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+186.284 key code=115 value=0
+186.444 key code=115 value=1
+186.477 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+186.580 key code=115 value=0
+186.727 key code=115 value=1
+186.763 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+186.874 key code=115 value=0
+187.017 key code=115 value=1
+187.048 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+187.141 key code=115 value=0
+187.294 key code=115 value=1
+187.342 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+187.404 key code=115 value=0
+188.004 key code=115 value=1
+188.040 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+188.154 key code=115 value=0
+188.300 key code=115 value=1
+188.333 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+188.417 key code=115 value=0
+188.577 key code=115 value=1
+188.612 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+188.667 key code=115 value=0
+188.794 key code=115 value=1
+188.829 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+188.887 key code=115 value=0
+192.387 key code=115 value=1
+192.430 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+192.540 key code=115 value=0
+193.107 key code=115 value=1
+193.142 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+193.244 key code=115 value=0
+193.424 key code=115 value=1
+193.455 volume unavailable: Translate ID error: '-1' is not a valid ID (returned by default-nodes-api)
+193.547 key code=115 value=0
+851.070 listening event1 gpio-keys
+851.076 listening event0 qpnp_pon
+851.080 ready; short Power toggles blanking; volume targets real default audio sink
+857.094 key code=115 value=1
+857.145 volume motorola=55%
+857.180 key code=115 value=0
+857.687 key code=115 value=1
+857.720 volume motorola=60%
+857.794 key code=115 value=0
+858.107 key code=115 value=1
+858.139 volume motorola=65%
+858.250 key code=115 value=0
+858.487 key code=115 value=1
+858.519 volume motorola=70%
+858.624 key code=115 value=0
+858.927 key code=115 value=1
+858.959 volume motorola=75%
+859.047 key code=115 value=0
+859.344 key code=115 value=1
+859.378 volume motorola=80%
+859.480 key code=115 value=0
+859.950 key code=115 value=1
+859.983 volume motorola=85%
+860.074 key code=115 value=0
+860.374 key code=115 value=1
+860.404 volume motorola=90%
+860.534 key code=115 value=0
+861.742 key code=114 value=1
+861.776 volume motorola=85%
+861.915 key code=114 value=0
+862.240 key code=114 value=1
+862.273 volume motorola=80%
+862.406 key code=114 value=0
+862.690 key code=114 value=1
+862.724 volume motorola=75%
+862.829 key code=114 value=0
+863.080 key code=114 value=1
+863.113 volume motorola=70%
+863.244 key code=114 value=0
+863.526 key code=114 value=1
+863.564 volume motorola=65%
+863.693 key code=114 value=0
+863.981 key code=114 value=1
+864.014 volume motorola=60%
+864.106 key code=114 value=0
+864.369 key code=114 value=1
+864.405 volume motorola=55%
+864.543 key code=114 value=0
+866.047 key code=115 value=1
+866.080 volume motorola=60%
+867.660 key code=115 value=0
+868.010 key code=115 value=1
+868.044 volume motorola=65%
+868.177 key code=115 value=0
+868.420 key code=115 value=1
+868.454 volume motorola=70%
+868.557 key code=115 value=0
+868.807 key code=115 value=1
+868.842 volume motorola=75%
+868.914 key code=115 value=0
+869.107 key code=115 value=1
+869.139 volume motorola=80%
+869.237 key code=115 value=0
+869.434 key code=115 value=1
+869.470 volume motorola=85%
+869.537 key code=115 value=0
+869.780 key code=115 value=1
+869.813 volume motorola=90%
+869.890 key code=115 value=0
+870.150 key code=115 value=1
+870.183 volume motorola=95%
+870.277 key code=115 value=0
+871.522 key code=116 value=1
+871.722 key code=116 value=0
+871.739 power screen_blanked=True; password_lock=False
+872.694 key code=116 value=1
+872.867 key code=116 value=0
+872.873 power screen_blanked=False; password_lock=False
+874.532 key code=114 value=1
+874.570 volume motorola=90%
+874.687 key code=114 value=0
+874.923 key code=114 value=1
+874.955 volume motorola=85%
+875.053 key code=114 value=0
+875.360 key code=114 value=1
+875.393 volume motorola=80%
+875.460 key code=114 value=0

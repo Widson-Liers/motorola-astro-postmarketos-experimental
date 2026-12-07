@@ -1,0 +1,12 @@
+{
+  "server": "http://192.0.2.1:8096",
+  "version": "10.11.6",
+  "media_path": "/media/Hub-sda1/Jellyfin-Teste/Teste-Motorola.mp4",
+  "item_id": "5d7027590471f5b66b461a3470d2cadf",
+  "stream_bytes": 363913,
+  "stream_sha256": "562967a0779dcb78ae342c347442d7c7d009a46e6a36570b47d7a7fc1df3f6a4",
+  "mode": "direct original file; no transcoding requested",
+  "physical_playback_confirmed": true,
+  "playback_confirmation": "Usuario confirmou: ok o video funcionou, no navegador Jellyfin pelo hub Ethernet.",
+  "startup_wizard_completed": true
+}

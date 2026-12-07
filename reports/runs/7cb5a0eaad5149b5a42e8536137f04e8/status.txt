@@ -1,0 +1,7 @@
+native init started
+postmarketOS root mounted
+RAM driver 67da86f41c725189ec597bd6b4fc29ca9b74b6fbdbb0fdde7de3e8085ab5470b  /tmp/linux/usr/lib/xorg/modules/drivers/modesetting_drv.so
+DRM device ready
+switching to Linux root
+GDB starting
+DSI-1 active 720x1600

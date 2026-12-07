@@ -1,0 +1,61 @@
+{
+  "ethernet": [
+    {
+      "interface": "eth0",
+      "carrier": "1",
+      "ip": "192.0.2.1",
+      "prefix": 24,
+      "gateway": "192.0.2.1",
+      "dns": [
+        "1.1.1.1",
+        "1.0.0.1"
+      ],
+      "https": false,
+      "https_error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "storage": [
+    {
+      "device": "/dev/sda1",
+      "filesystem": "vfat",
+      "mount": "/media/Hub-sda1",
+      "read_only": true,
+      "directory_read": true,
+      "sample_bytes_read": 36,
+      "sample_sha256": "e2794a7f4fa90e4cd016c79c1b9a5579f99312dffb13c45bd39459550e0737fd"
+    }
+  ],
+  "power": {
+    "pc_port": {
+      "online": "0"
+    },
+    "dc": {
+      "online": "0"
+    },
+    "bms": {
+      "capacity": "100",
+      "current_now": "-193847",
+      "voltage_now": "4388660",
+      "charge_counter": "4578651"
+    },
+    "main": {},
+    "qcom_battery": {
+      "status": "Charging",
+      "capacity": "100",
+      "current_now": "193847",
+      "voltage_now": "4388660",
+      "charge_counter": "4578651"
+    },
+    "usb": {
+      "online": "1",
+      "voltage_now": "4902343",
+      "typec_mode": "Source attached (high current)"
+    }
+  },
+  "internet": {
+    "url": "https://www.google.com/generate_204",
+    "http_status": 204,
+    "tls_verified": true,
+    "success": true
+  }
+}

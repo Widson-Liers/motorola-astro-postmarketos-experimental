@@ -1,0 +1,13 @@
+native init started
+postmarketOS root mounted
+RAM driver eb3f084747332dc0fd2d4c60337c8414942aed490b3059aba244670f8460579e  /tmp/linux/usr/lib/xorg/modules/drivers/modesetting_drv.so
+Himax firmware available under supplier and fallback names
+loaded himax_v2_mmi_hx83102d
+loaded himax_v2_mmi
+loaded nova_0flash_mmi
+DRM device ready
+maintenance dependencies copied into Linux root
+switching to Linux root
+GDB starting
+DSI-1 active 720x1600
+Xfce panel running

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.img
+*.ext4
+*.ko
+*.pem
+*.der
+*.key
+*.private.*
+*credentials*
+keys/
+downloads/
+build/
+local-artifacts/
+*.zip
+*.tar.gz

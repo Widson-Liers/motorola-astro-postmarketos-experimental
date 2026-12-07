@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-11-29T05:25:14.3662605-03:00",
+  "user_backup_confirmed": true,
+  "user_authorized_lock_and_wipe": true,
+  "standard_command": "flashing lock",
+  "standard_command_result": "failed; state remained flashing_unlocked",
+  "motorola_command": "oem lock",
+  "motorola_command_result": "Bootloader is now locked; OKAY",
+  "securestate": "flashing_locked",
+  "slot": "b",
+  "slot_successful": true,
+  "slot_unbootable": false,
+  "reboot_to_android_command_succeeded": true,
+  "android_screen_confirmation": "User reports phone no longer powers on; Android boot NOT confirmed",
+  "project_on_pc_preserved": true,
+  "recovery_check": "2026-11-29: no ADB, fastboot, Motorola or Qualcomm emergency USB device detected; awaiting physical Power-only restart observation"
+}

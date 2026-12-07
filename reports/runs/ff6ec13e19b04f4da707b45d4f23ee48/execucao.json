@@ -1,0 +1,9 @@
+{
+  "hipotese": "Obter rede USB usando função RNDIS compatível com kernel Qualcomm",
+  "mudanca": "Fallback rndis_bam e gsi, com registro da seleção e interface",
+  "esperado": "USB enumerado e SSH autenticado para investigar firmware Himax na mesma sessão",
+  "image": "astro-build-56440610891485baf4be79b541d9f1ca2065dac39360b29f55266738cb9800f6.img",
+  "sha256": "56440610891485baf4be79b541d9f1ca2065dac39360b29f55266738cb9800f6",
+  "observacao_fisica": "Tela preta/logotipo/bateria; usuário reiniciou manualmente e Android voltou desbloqueado",
+  "proximo_passo": "Controle 89cf selecionado sem recompilar; próximo teste autorizado deve medir reprodutibilidade antes de nova mudança. Auditoria de imagens íntegra e init idêntico"
+}

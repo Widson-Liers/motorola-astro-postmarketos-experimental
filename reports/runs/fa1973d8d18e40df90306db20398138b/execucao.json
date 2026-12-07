@@ -1,0 +1,9 @@
+{
+  "hipotese": "Obter acesso SSH antes do Xorg para diagnosticar o toque sem reiniciar",
+  "mudanca": "RNDIS DHCP SSH e sessão de manutenção com prazo renovável",
+  "esperado": "Conexão SSH autenticada a 172.16.42.1:2222 e leitura de entrada na mesma sessão",
+  "image": "astro-build-87bfe7fd53a8da649b0e70fec0fb5af994111fcd54dad9e6b7a0d74e6997b039.img",
+  "sha256": "87bfe7fd53a8da649b0e70fec0fb5af994111fcd54dad9e6b7a0d74e6997b039",
+  "observacao_fisica": "Xfce visível; toque sem resposta; Android voltou automaticamente",
+  "proximo_passo": "Validar correção da cópia das dependências após switch_root; investigar request_firmware Himax -11 com SSH disponível"
+}

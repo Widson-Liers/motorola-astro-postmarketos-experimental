@@ -1,0 +1,10 @@
+{
+  "hipotese": "Power foi reconhecido mas falhou por chamada get_title inexistente; expiracao do monitor encerrou acesso anterior",
+  "mudanca": "Mesmo kernel NCM e modulos; somente controle Power e registro final watchdog alterados, monitor externo atualizado para 120 minutos",
+  "esperado": "Xfce/toque/SSH preservados, Power apaga e restaura tela sem erro, manutencao renovada sem timeout de 30 minutos",
+  "image": "astro-buttons-9a2a704fbbb70e17385b9a9688eb99d9102029bccc2b332cff72c801dbbf4160.img",
+  "sha256": "9a2a704fbbb70e17385b9a9688eb99d9102029bccc2b332cff72c801dbbf4160",
+  "ssh_confirmado": true,
+  "proximo_passo": "Preservar sessao atual; integrar os arquivos de audio validados ao pacote de inicializacao antes de novo boot. Wi-Fi/Bluetooth ainda pendentes. Android permanece padrao.",
+  "observacao_fisica": "Usuario confirmou Power, som do video e volume aumentando/diminuindo pelos botoes. Xfce/toque/USB preservados. Audio corrigido ao vivo com modulos compativeis assinados, firmware ADSP por helper restrito e sink PulseAudio motorola."
+}

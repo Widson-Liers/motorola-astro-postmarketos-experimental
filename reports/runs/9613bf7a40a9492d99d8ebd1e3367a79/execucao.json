@@ -1,0 +1,9 @@
+{
+  "hipotese": "Verificar se a imagem exata 89cf que exibiu Xfce inicia novamente sem alterações",
+  "mudanca": "Retorno ao artefato imutável de controle; nenhuma recompilação",
+  "esperado": "Pasta do ID criada e confirmação física de Xfce, ou repetição da falha anterior aos registros",
+  "image": "astro-build-89cf4df0da3adbdce01f159d4a29bc905421a7bcf69ce048635b62cc711ed603.img",
+  "sha256": "89cf4df0da3adbdce01f159d4a29bc905421a7bcf69ce048635b62cc711ed603",
+  "observacao_fisica": "Xfce apareceu com imagem 89cf sem recompilar; Android retornou automaticamente e coleta concluída",
+  "proximo_passo": "Base de controle reproduzida; corrigir carregamento Himax e acesso USB com mudança isolada, preservando vídeo validado"
+}

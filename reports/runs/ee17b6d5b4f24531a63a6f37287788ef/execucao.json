@@ -1,0 +1,11 @@
+{
+  "hipotese": "Conferir particoes Android sem permissao de leitura no sistema de producao",
+  "mudanca": "Ambiente minimo em RAM com armazenamento bloqueado somente leitura antes do SSH",
+  "esperado": "SSH autenticado, MMC readonly, nenhuma montagem de midia, hashes e assinaturas conferidos",
+  "image": "audit-readonly-bf350709094e4013b8f1d2227c11a0e0fb90cdb4d4f0f1bbe75677d8b2435f47.img",
+  "sha256": "bf350709094e4013b8f1d2227c11a0e0fb90cdb4d4f0f1bbe75677d8b2435f47",
+  "autorizacao": "Usuario confirmou sim para reinicio temporario de auditoria; nao autoriza lock/flash/erase",
+  "resultado": "Imagem aceita em memoria, mas SSH nao respondeu. Android retornou automaticamente e foi detectado por ADB; particoes nao comparadas.",
+  "observacao_fisica": "Retorno ao Android confirmado pelo PC; sem lock/flash/erase",
+  "proximo_passo": "CPIO corrigido para colocar diretorios antes dos arquivos; round-trip de conteudo e ordem passou. Nova imagem preparada, ainda nao iniciada. Exige nova autorizacao de reinicio."
+}

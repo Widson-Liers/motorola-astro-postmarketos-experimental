@@ -1,0 +1,9 @@
+{
+  "hipotese": "Ativar USB CDC NCM disponível no kernel sem depender do IPA",
+  "mudanca": "Substituição RNDIS GSI por ncm.usb0 e descritores CDC; toque e vídeo preservados",
+  "esperado": "Adaptador USB NCM no Windows, DHCP 172.16.42.2 e SSH autenticado; Xfce e toque mantidos",
+  "image": "astro-build-b8c81f56568a1f36c1d0b06f2b7fd6e6f3b7ac62ef23fdd4a9ff6a7d0da3e5ef.img",
+  "sha256": "b8c81f56568a1f36c1d0b06f2b7fd6e6f3b7ac62ef23fdd4a9ff6a7d0da3e5ef",
+  "observacao_fisica": "Android desbloqueado; coleta completa. Xfce, clique e 2324 eventos confirmados. NCM parou ao escrever MAC antes do bind, com ENODEV",
+  "proximo_passo": "Validar script corrigido que mantém MAC padrão e chega à conexão UDC; kernel/toque preservados"
+}

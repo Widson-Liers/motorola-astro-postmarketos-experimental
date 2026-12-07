@@ -1,0 +1,57 @@
+diff --git a/drivers/usb/gadget/function/f_ncm.c b/drivers/usb/gadget/function/f_ncm.c
+index f48b08ef..00f4ab1e 100644
+--- a/drivers/usb/gadget/function/f_ncm.c
++++ b/drivers/usb/gadget/function/f_ncm.c
+@@ -531,6 +531,7 @@ static inline void ncm_reset_values(struct f_ncm *ncm)
+ {
+ 	ncm->parser_opts = &ndp16_opts;
+ 	ncm->is_crc = false;
++	ncm->ndp_sign = ncm->parser_opts->ndp_sign;
+ 	ncm->port.cdc_filter = DEFAULT_FILTER;
+ 
+ 	/* doesn't make sense for ncm, fixed size used */
+@@ -793,6 +794,8 @@ static int ncm_setup(struct usb_function *f, const struct usb_ctrlrequest *ctrl)
+ 		default:
+ 			goto invalid;
+ 		}
++		ncm->ndp_sign = ncm->parser_opts->ndp_sign |
++			(ncm->is_crc ? NCM_NDP_HDR_CRC : 0);
+ 		value = 0;
+ 		break;
+ 	}
+diff --git a/kernel/Makefile b/kernel/Makefile
+index 29071ac3..6bc3590f 100644
+--- a/kernel/Makefile
++++ b/kernel/Makefile
+@@ -141,3 +141,6 @@ $(obj)/kheaders_data.tar.xz: FORCE
+ 	$(call cmd,genikh)
+ 
+ clean-files := kheaders_data.tar.xz kheaders.md5
++
++# Match original Clang symbol type descriptions, not optimization behavior.
++CFLAGS_panic.o += -include $(srctree)/scripts/genksyms/astro-clang-abi.h
+diff --git a/kernel/printk/Makefile b/kernel/printk/Makefile
+index abb0042a..e9157165 100644
+--- a/kernel/printk/Makefile
++++ b/kernel/printk/Makefile
+@@ -1,3 +1,6 @@
+ obj-y	= printk.o
+ obj-$(CONFIG_PRINTK_NMI)		+= nmi.o
+ obj-$(CONFIG_A11Y_BRAILLE_CONSOLE)	+= braille.o
++
++# Match original Clang symbol type descriptions, not optimization behavior.
++CFLAGS_printk.o += -include $(srctree)/scripts/genksyms/astro-clang-abi.h
+--- /dev/null
++++ b/scripts/genksyms/astro-clang-abi.h
+@@ -0,0 +1,11 @@
++/* Preserve the original Clang ABI type description with GCC builds.
++ * Only optimization/visibility annotations differ; never change real C code.
++ * The ordinary compiler pass sees an empty header.
++ */
++#ifdef __GENKSYMS__
++#include <linux/compiler.h>
++#undef __cold
++#define __cold
++#undef __visible
++#define __visible
++#endif

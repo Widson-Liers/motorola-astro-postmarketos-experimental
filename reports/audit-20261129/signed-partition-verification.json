@@ -1,0 +1,114 @@
+{
+  "slots": {
+    "b": {
+      "signature_valid": true,
+      "manufacturer_key_matches": true,
+      "flags": 0,
+      "rollback_index": 18,
+      "properties": {
+        "HAB_META": "b'astro_50'",
+        "com.android.build.product.fingerprint": "b'motorola/astro_retail/astro:11/RPLS31.Q2-63-10-2-9/c6698:user/test-keys'",
+        "com.android.build.product.os_version": "b'11'",
+        "com.android.build.product.security_patch": "b'2022-06-01'",
+        "com.android.build.vendor.fingerprint": "b'motorola/astro_retail/astro:11/RPLS31.Q2-63-10-2-9/c6698:user/release-keys'",
+        "com.android.build.vendor.os_version": "b'11'",
+        "com.android.build.vendor.security_patch": "b'2022-06-01'",
+        "com.android.build.recovery.fingerprint": "b'motorola/astro_retail/astro:11/RPLS31.Q2-63-10-2-9/c6698:user/release-keys'",
+        "com.android.build.boot.fingerprint": "b'motorola/astro_retail/astro:11/RPLS31.Q2-63-10-2-9/c6698:user/release-keys'",
+        "com.android.build.boot.os_version": "b'11'",
+        "com.android.build.boot.security_patch": "b'2022-06-01'",
+        "com.android.build.system.fingerprint": "b'motorola/astro_retail/astro:11/RPLS31.Q2-63-10-2-9/c6698:user/release-keys'",
+        "com.android.build.system.os_version": "b'11'",
+        "com.android.build.system.security_patch": "b'2022-06-01'",
+        "com.android.build.dtbo.fingerprint": "b'motorola/astro_retail/astro:11/RPLS31.Q2-63-10-2-9/c6698:user/release-keys'"
+      },
+      "partitions": {
+        "boot": {
+          "verified": true,
+          "method": "device bytes match original package; original matches identical signed vbmeta"
+        },
+        "dtbo": {
+          "verified": true,
+          "method": "device bytes match original package; original matches identical signed vbmeta"
+        },
+        "recovery": {
+          "verified": true,
+          "method": "device bytes match original package; original matches identical signed vbmeta"
+        },
+        "product": {
+          "verified": true,
+          "bytes_checked": 2231287808,
+          "method": "AvbHashtreeDescriptor"
+        },
+        "system": {
+          "verified": true,
+          "bytes_checked": 1271103488,
+          "method": "AvbHashtreeDescriptor"
+        },
+        "vendor": {
+          "verified": true,
+          "bytes_checked": 526532608,
+          "method": "AvbHashtreeDescriptor"
+        }
+      },
+      "all_descriptors_verified": true
+    },
+    "a": {
+      "signature_valid": true,
+      "manufacturer_key_matches": true,
+      "flags": 0,
+      "rollback_index": 17,
+      "properties": {
+        "HAB_META": "b'astro_50'",
+        "com.android.build.product.fingerprint": "b'motorola/astro_retail/astro:11/RPLS31.Q2-63-10-2-8/f8c57:user/test-keys'",
+        "com.android.build.product.os_version": "b'11'",
+        "com.android.build.product.security_patch": "b'2022-04-01'",
+        "com.android.build.vendor.fingerprint": "b'motorola/astro_retail/astro:11/RPLS31.Q2-63-10-2-8/f8c57:user/release-keys'",
+        "com.android.build.vendor.os_version": "b'11'",
+        "com.android.build.vendor.security_patch": "b'2022-04-01'",
+        "com.android.build.recovery.fingerprint": "b'motorola/astro_retail/astro:11/RPLS31.Q2-63-10-2-8/f8c57:user/release-keys'",
+        "com.android.build.boot.fingerprint": "b'motorola/astro_retail/astro:11/RPLS31.Q2-63-10-2-8/f8c57:user/release-keys'",
+        "com.android.build.boot.os_version": "b'11'",
+        "com.android.build.boot.security_patch": "b'2022-04-01'",
+        "com.android.build.system.fingerprint": "b'motorola/astro_retail/astro:11/RPLS31.Q2-63-10-2-8/f8c57:user/release-keys'",
+        "com.android.build.system.os_version": "b'11'",
+        "com.android.build.system.security_patch": "b'2022-04-01'",
+        "com.android.build.dtbo.fingerprint": "b'motorola/astro_retail/astro:11/RPLS31.Q2-63-10-2-8/f8c57:user/release-keys'"
+      },
+      "partitions": {
+        "boot": {
+          "verified": true,
+          "bytes_checked": 12029952,
+          "method": "AvbHashDescriptor"
+        },
+        "dtbo": {
+          "verified": true,
+          "bytes_checked": 340006,
+          "method": "AvbHashDescriptor"
+        },
+        "recovery": {
+          "verified": true,
+          "bytes_checked": 20647936,
+          "method": "AvbHashDescriptor"
+        },
+        "product": {
+          "verified": true,
+          "bytes_checked": 2231287808,
+          "method": "AvbHashtreeDescriptor"
+        },
+        "system": {
+          "verified": true,
+          "bytes_checked": 1271054336,
+          "method": "AvbHashtreeDescriptor"
+        },
+        "vendor": {
+          "verified": true,
+          "bytes_checked": 526544896,
+          "method": "AvbHashtreeDescriptor"
+        }
+      },
+      "all_descriptors_verified": true
+    }
+  },
+  "scope": "signed boot/hash and logical dm-verity descriptors; excludes userdata, RPMB and OEM lock eligibility"
+}

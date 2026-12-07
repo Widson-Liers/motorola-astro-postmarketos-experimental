@@ -1,0 +1,23 @@
+[
+  {
+    "module": "vendor/lib/modules/1.1/himax_v2_mmi.ko",
+    "vermagic": "4.9.227-perf+ SMP preempt mod_unload modversions aarch64",
+    "release_matches": true,
+    "required_symbols": 109,
+    "mismatches": []
+  },
+  {
+    "module": "vendor/lib/modules/1.1/himax_v2_mmi_hx83102d.ko",
+    "vermagic": "4.9.227-perf+ SMP preempt mod_unload modversions aarch64",
+    "release_matches": true,
+    "required_symbols": 15,
+    "mismatches": []
+  },
+  {
+    "module": "vendor/lib/modules/1.1/nova_0flash_mmi.ko",
+    "vermagic": "4.9.227-perf+ SMP preempt mod_unload modversions aarch64",
+    "release_matches": true,
+    "required_symbols": 94,
+    "mismatches": []
+  }
+]
